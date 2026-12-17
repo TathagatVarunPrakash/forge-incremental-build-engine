@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" font-family="sans-serif">
+<rect width="640" height="340" fill="white"/>
+<text x="320" y="24" text-anchor="middle" font-size="15" font-weight="bold">Forge: targets rebuilt after a change (600-target monorepo, median of 20)</text>
+<line x1="50" y1="290" x2="620" y2="290" stroke="#333"/>
+<rect x="70" y="289.6" width="80" height="0.4" fill="#b45309"/><text x="110" y="281.6" text-anchor="middle" font-size="14" font-weight="bold">0.2%</text><text x="110" y="312" text-anchor="middle" font-size="12">One app file</text><rect x="210" y="282.9" width="80" height="7.1" fill="#b45309"/><text x="250" y="274.9" text-anchor="middle" font-size="14" font-weight="bold">2.8%</text><text x="250" y="312" text-anchor="middle" font-size="12">One lib change</text><rect x="350" y="227.3" width="80" height="62.7" fill="#b45309"/><text x="390" y="219.3" text-anchor="middle" font-size="14" font-weight="bold">25.1%</text><text x="390" y="312" text-anchor="middle" font-size="12">One core change</text><rect x="490" y="40.0" width="80" height="250.0" fill="#6b7280"/><text x="530" y="32.0" text-anchor="middle" font-size="14" font-weight="bold">100.0%</text><text x="530" y="312" text-anchor="middle" font-size="12">Full rebuild</text>
+</svg>

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forge-build-engine"
+version = "1.0.0"
+description = "Incremental build engine: Merkle content-hash fingerprints, dirty propagation, critical-path parallel scheduling, content-addressed cache"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tathagat Varun Prakash" }]
+
+[project.scripts]
+forge = "forge.cli:main"
+
+[tool.setuptools]
+packages = ["forge"]

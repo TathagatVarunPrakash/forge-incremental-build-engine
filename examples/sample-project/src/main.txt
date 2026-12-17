@@ -1,0 +1,2 @@
+# entry point
+print(render(parse('hello forge')))

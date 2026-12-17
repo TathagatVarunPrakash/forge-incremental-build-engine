@@ -1,0 +1,60 @@
+{
+ "targets": [
+  {
+   "name": "util",
+   "inputs": [
+    "src/util.txt"
+   ],
+   "output": "build/util.out",
+   "command": "minify",
+   "duration": 1.0
+  },
+  {
+   "name": "parser",
+   "deps": [
+    "util"
+   ],
+   "inputs": [
+    "src/parser.txt"
+   ],
+   "output": "build/parser.out",
+   "command": "minify",
+   "duration": 2.0
+  },
+  {
+   "name": "ui",
+   "deps": [
+    "util"
+   ],
+   "inputs": [
+    "src/ui.txt"
+   ],
+   "output": "build/ui.out",
+   "command": "minify",
+   "duration": 1.5
+  },
+  {
+   "name": "banner",
+   "inputs": [
+    "assets/banner.txt"
+   ],
+   "output": "build/banner.out",
+   "command": "upper",
+   "duration": 0.5
+  },
+  {
+   "name": "app",
+   "deps": [
+    "parser",
+    "ui",
+    "banner"
+   ],
+   "inputs": [
+    "src/main.txt"
+   ],
+   "output": "build/app.out",
+   "command": "bundle",
+   "duration": 1.0
+  }
+ ]
+}

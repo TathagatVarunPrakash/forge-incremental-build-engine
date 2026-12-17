@@ -1,0 +1,53 @@
+{
+  "config": {
+    "monorepos": 20,
+    "targets_per_repo": 600,
+    "layers": {
+      "core": 40,
+      "lib": 160,
+      "svc": 250,
+      "app": 150
+    },
+    "seed_start": 7000,
+    "data": "seeded synthetic monorepo graphs (forge.simulator)"
+  },
+  "full_build": {
+    "sequential_makespan_s_median": 1144.4,
+    "critical_path_s_median": 26.1,
+    "level_by_level_8w_s_median": 144.2,
+    "list_schedule_makespan_s_median": {
+      "1": 1144.4,
+      "2": 572.2,
+      "4": 286.2,
+      "8": 143.1
+    },
+    "speedup_8w_vs_sequential": 8.0,
+    "list_vs_level_8w_pct_faster": 0.8
+  },
+  "incremental": {
+    "one_app_file": {
+      "rebuilt_targets_median": 1.0,
+      "rebuilt_pct_median": 0.17,
+      "incremental_makespan_s_median": 1.51,
+      "time_saved_pct_median": 99.87,
+      "level_makespan_s_median": 1.51,
+      "list_vs_level_pct_faster_median": 0.0
+    },
+    "one_lib_change": {
+      "rebuilt_targets_median": 17.0,
+      "rebuilt_pct_median": 2.83,
+      "incremental_makespan_s_median": 7.3,
+      "time_saved_pct_median": 99.37,
+      "level_makespan_s_median": 9.03,
+      "list_vs_level_pct_faster_median": 15.47
+    },
+    "one_core_change": {
+      "rebuilt_targets_median": 150.5,
+      "rebuilt_pct_median": 25.08,
+      "incremental_makespan_s_median": 36.17,
+      "time_saved_pct_median": 96.81,
+      "level_makespan_s_median": 39.12,
+      "list_vs_level_pct_faster_median": 4.74
+    }
+  }
+}
